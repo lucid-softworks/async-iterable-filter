@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/async-iterable-filter",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Lazily filter sync or async iterable values.",
   "keywords": [
     "async",
